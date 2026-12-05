@@ -1,0 +1,11 @@
+target/
+node_modules/
+dist/
+clips/
+src-tauri/binaries/*.exe
+*.log
+.DS_Store
+Thumbs.db
+
+.agents/
+skills-lock.json
